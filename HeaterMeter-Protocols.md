@@ -8,11 +8,11 @@ The HeaterMeter outputs sentences resembling GPS NMEA over the serial line.
 
 **`$HMAL`**
 
-**Description:** A space-delimited list of analog pin reading ranges, calculated by subtracting the lowest reading from the highest for each pin, represented as a single byte. 
+**Description:** A space-delimited list of....
 
 **Example:**
 
-```$HMAR f c c```
+```$HMAL ...........```
 
 ---
 
@@ -22,7 +22,7 @@ The HeaterMeter outputs sentences resembling GPS NMEA over the serial line.
 
 **Example:**
 
-```$HMAR f c c```
+```$HMAR ......```
 
 ---
 
