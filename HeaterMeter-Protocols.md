@@ -1,6 +1,3 @@
-HeaterMeter Protocols
-=====================
-
 The Arduino-based HeaterMeter and Raspberry Pi-based LinkMeter communicate via a simple plaintext serial protocol over GPIO pins.  
 
 ## HeaterMeter to linkmeterd
